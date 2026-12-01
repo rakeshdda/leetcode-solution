@@ -225,6 +225,7 @@ Repository containing my accepted LeetCode solutions.
 ## Binary Search Tree
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/rakeshdda/leetcode-solution/tree/master/0035-search-insert-position) |
 | [0098-validate-binary-search-tree](https://github.com/rakeshdda/leetcode-solution/tree/master/0098-validate-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rakeshdda/leetcode-solution/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0209-minimum-size-subarray-sum](https://github.com/rakeshdda/leetcode-solution/tree/master/0209-minimum-size-subarray-sum) |
@@ -246,6 +247,7 @@ Repository containing my accepted LeetCode solutions.
 ## Array
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/rakeshdda/leetcode-solution/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/rakeshdda/leetcode-solution/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/rakeshdda/leetcode-solution/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/rakeshdda/leetcode-solution/tree/master/0085-maximal-rectangle) |
