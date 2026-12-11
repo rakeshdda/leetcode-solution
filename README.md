@@ -269,6 +269,7 @@ Repository containing my accepted LeetCode solutions.
 | [0347-top-k-frequent-elements](https://github.com/rakeshdda/leetcode-solution/tree/master/0347-top-k-frequent-elements) |
 | [0416-partition-equal-subset-sum](https://github.com/rakeshdda/leetcode-solution/tree/master/0416-partition-equal-subset-sum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/rakeshdda/leetcode-solution/tree/master/0417-pacific-atlantic-water-flow) |
+| [0494-target-sum](https://github.com/rakeshdda/leetcode-solution/tree/master/0494-target-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/rakeshdda/leetcode-solution/tree/master/0540-single-element-in-a-sorted-array) |
 | [0542-01-matrix](https://github.com/rakeshdda/leetcode-solution/tree/master/0542-01-matrix) |
 | [0658-find-k-closest-elements](https://github.com/rakeshdda/leetcode-solution/tree/master/0658-find-k-closest-elements) |
@@ -380,6 +381,7 @@ Repository containing my accepted LeetCode solutions.
 | ------- |
 | [0113-path-sum-ii](https://github.com/rakeshdda/leetcode-solution/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/rakeshdda/leetcode-solution/tree/master/0257-binary-tree-paths) |
+| [0494-target-sum](https://github.com/rakeshdda/leetcode-solution/tree/master/0494-target-sum) |
 ## Quickselect
 |  |
 | ------- |
@@ -503,6 +505,7 @@ Repository containing my accepted LeetCode solutions.
 | [0085-maximal-rectangle](https://github.com/rakeshdda/leetcode-solution/tree/master/0085-maximal-rectangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/rakeshdda/leetcode-solution/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/rakeshdda/leetcode-solution/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/rakeshdda/leetcode-solution/tree/master/0494-target-sum) |
 | [0542-01-matrix](https://github.com/rakeshdda/leetcode-solution/tree/master/0542-01-matrix) |
 ## DP on Trees
 |  |
@@ -548,10 +551,12 @@ Repository containing my accepted LeetCode solutions.
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/rakeshdda/leetcode-solution/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/rakeshdda/leetcode-solution/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/rakeshdda/leetcode-solution/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/rakeshdda/leetcode-solution/tree/master/0494-target-sum) |
 ## Binary Lifting
 |  |
 | ------- |
