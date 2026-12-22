@@ -8,11 +8,11 @@ class Solution {
             Arrays.fill(t[i], -1);
         }
          
-         int ways =findMinWays(coins, amount, n, t);
+         int ways =findWays(coins, amount, n, t);
 
         return ways;
     }
-    public int findMinWays(int[] coins,int amount, int n, int [][] t){
+    public int findWays(int[] coins,int amount, int n, int [][] t){
         if(n==0){
             if(amount ==0){
                 return 1;
@@ -25,9 +25,9 @@ class Solution {
         }
 
         if(coins[n-1] <= amount){
-            return t[n][amount] =  findMinWays(coins, amount- coins[n-1], n, t)+ findMinWays(coins, amount, n-1, t);
+            return t[n][amount] =  findWays(coins, amount- coins[n-1], n, t)+ findWays(coins, amount, n-1, t);
         }else{
-            return t[n][amount] =findMinWays(coins, amount, n-1, t);
+            return t[n][amount] =findWays(coins, amount, n-1, t);
         }
     }
 }
