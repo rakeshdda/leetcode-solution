@@ -21,26 +21,30 @@ class Solution {
             return result;
         }
 
-        Queue<TreeNode> queue = new LinkedList<>();
+        Queue<TreeNode> queue= new LinkedList<>();
+
         queue.offer(root);
-       
-       while(!queue.isEmpty()){
-        int levelSize = queue.size();
-        List<Integer> currentLevelList = new ArrayList<>(levelSize);
 
-        for(int i=0; i< levelSize; i++){
-            TreeNode currentNode = queue.poll();
-            currentLevelList.add(currentNode.val);
+        while(!queue.isEmpty()){
+            int levelSize =queue.size();
 
-            if(currentNode.left != null){
-                queue.offer(currentNode.left);
+            List<Integer> levelList = new ArrayList<>();
+
+            for(int i=0; i< levelSize; i++){
+                TreeNode node =queue.poll();
+                levelList.add(node.val);
+
+                if(node.left != null){
+                    queue.offer(node.left);
+                }
+
+                if(node.right != null){
+                    queue.offer(node.right);
+                }
             }
-            if(currentNode.right != null){
-                queue.offer(currentNode.right);
-            }
+            result.add(levelList);
         }
-        result.add(currentLevelList);
-       }
-       return result;
+        return result;
+
     }
 }
