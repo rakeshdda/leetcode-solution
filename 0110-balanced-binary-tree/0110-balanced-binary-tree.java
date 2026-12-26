@@ -18,21 +18,19 @@ class Solution {
         if(root == null){
             return true;
         }
-        
-        int leftSubtreeHeight = height(root.left);
-        int rightSubtreeHeight = height(root.right);
 
-        int subtreeHeightDiff = Math.abs(leftSubtreeHeight - rightSubtreeHeight);
+        int leftHeight =height(root.left);
+        int rightHeight =height(root.right);
 
-        return subtreeHeightDiff <= 1 && isBalanced(root.left) && isBalanced(root.right);
+        int diff =Math.abs(leftHeight -rightHeight);
+
+        return diff <=1 && isBalanced(root.left) && isBalanced(root.right);
     }
     public int height(TreeNode root){
         if(root == null){
             return 0;
         }
-        int left=height(root.left);
-        int right= height(root.right);
 
-        return 1 + Math.max(left, right);
+        return 1+ Math.max(height(root.left), height(root.right));
     }
 }
