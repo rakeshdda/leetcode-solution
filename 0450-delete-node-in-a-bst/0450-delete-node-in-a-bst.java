@@ -13,41 +13,36 @@
  *     }
  * }
  */
-class Solution{
-	public TreeNode deleteNode(TreeNode root, int key){
-		if(root== null){
-			return null;
-		}
-		
-		if(key < root.val){
-			root.left = deleteNode(root.left, key);
-		}
-		else if(key > root.val){
-			root.right = deleteNode(root.right, key);
-		}
-		else{
-			//1) no left child, so
-			if(root.left == null){
-				return root.right;
-			}
-			//2) no right child ,so
-			if(root.right == null){
-				return root.left;
-			}
-			//3) if there is two children is available, full
-			TreeNode successor = findMin(root.right);
-			
-			root.val = successor.val;
-			
-			root.right = deleteNode(root.right, successor.val);
-			
-		}
-		return root;
-	}
-    private TreeNode findMin(TreeNode node){
-        while(node.left != null){
-            node = node.left;
+class Solution {
+    public TreeNode deleteNode(TreeNode root, int key) {
+        if (root == null) {
+            return null;
         }
-        return node;
+
+        if (root.val < key) {
+            root.right = deleteNode(root.right, key);
+        } else if (root.val > key) {
+            root.left = deleteNode(root.left, key);
+        } else {
+            if (root.left == null) {
+                return root.right;
+            } else if (root.right == null) {
+                return root.left;
+            }
+
+            TreeNode successor = findMin(root.right);
+
+            root.val = successor.val;
+            root.right = deleteNode(root.right, successor.val);
+        }
+
+        return root;
+    }
+
+    public TreeNode findMin(TreeNode root) {
+        while (root.left != null) {
+            root = root.left;
+        }
+        return root;
     }
 }
