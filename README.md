@@ -235,6 +235,7 @@ Repository containing my accepted LeetCode solutions.
 | [0222-count-complete-tree-nodes](https://github.com/rakeshdda/leetcode-solution/tree/master/0222-count-complete-tree-nodes) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/rakeshdda/leetcode-solution/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/rakeshdda/leetcode-solution/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0278-first-bad-version](https://github.com/rakeshdda/leetcode-solution/tree/master/0278-first-bad-version) |
 | [0450-delete-node-in-a-bst](https://github.com/rakeshdda/leetcode-solution/tree/master/0450-delete-node-in-a-bst) |
 | [0540-single-element-in-a-sorted-array](https://github.com/rakeshdda/leetcode-solution/tree/master/0540-single-element-in-a-sorted-array) |
 | [0658-find-k-closest-elements](https://github.com/rakeshdda/leetcode-solution/tree/master/0658-find-k-closest-elements) |
@@ -590,4 +591,8 @@ Repository containing my accepted LeetCode solutions.
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/rakeshdda/leetcode-solution/tree/master/1143-longest-common-subsequence) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/rakeshdda/leetcode-solution/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
