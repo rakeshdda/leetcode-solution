@@ -377,6 +377,7 @@ Repository containing my accepted LeetCode solutions.
 | [0451-sort-characters-by-frequency](https://github.com/rakeshdda/leetcode-solution/tree/master/0451-sort-characters-by-frequency) |
 | [1143-longest-common-subsequence](https://github.com/rakeshdda/leetcode-solution/tree/master/1143-longest-common-subsequence) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/rakeshdda/leetcode-solution/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1796-second-largest-digit-in-a-string](https://github.com/rakeshdda/leetcode-solution/tree/master/1796-second-largest-digit-in-a-string) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/rakeshdda/leetcode-solution/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/rakeshdda/leetcode-solution/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## Backtracking
@@ -422,6 +423,7 @@ Repository containing my accepted LeetCode solutions.
 | [0992-subarrays-with-k-different-integers](https://github.com/rakeshdda/leetcode-solution/tree/master/0992-subarrays-with-k-different-integers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/rakeshdda/leetcode-solution/tree/master/1248-count-number-of-nice-subarrays) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/rakeshdda/leetcode-solution/tree/master/1636-sort-array-by-increasing-frequency) |
+| [1796-second-largest-digit-in-a-string](https://github.com/rakeshdda/leetcode-solution/tree/master/1796-second-largest-digit-in-a-string) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/rakeshdda/leetcode-solution/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/rakeshdda/leetcode-solution/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/rakeshdda/leetcode-solution/tree/master/3090-maximum-length-substring-with-two-occurrences) |
